@@ -1,13 +1,12 @@
-# 欢迎
+---
+hide:
+  - navigation
+---
 
-这是一个运行在 Android / Termux 上的最小站点样板。
+# hebinoff
 
-## 特性
+欢迎。站点分为三个部分：
 
-- 主题：MaterialX（黑色配色）
-- 搜索：已关闭
-- 端口：8000，局域网可访问
-
-## 下一步
-
-编辑 `docs/` 下的 Markdown 文件，保存后页面会自动刷新。
+- [作品](works/2026/index.md)
+- [博客](blog/index.md)
+- [联系](contact.md)
