@@ -6,12 +6,52 @@
         <changefreq>daily</changefreq>
     </url>
     <url>
-        <loc>https://hebinon.cv/guide/</loc>
+        <loc>https://hebinon.cv/contact/</loc>
         <lastmod>2026-12-17</lastmod>
         <changefreq>daily</changefreq>
     </url>
     <url>
-        <loc>https://hebinon.cv/termux-mkdocs-materialx/</loc>
+        <loc>https://hebinon.cv/blog/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/blog/2026/12/17/%E5%BC%80%E7%AF%87/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/works/2023/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/works/2024/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/works/2025/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/works/2026/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/works/2026/test-article/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/blog/archive/2026/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://hebinon.cv/blog/category/%E9%9A%8F%E7%AC%94/</loc>
         <lastmod>2026-12-17</lastmod>
         <changefreq>daily</changefreq>
     </url>
