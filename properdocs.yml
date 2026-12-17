@@ -1,0 +1,19 @@
+site_name: hebinoff
+site_url: https://hebinon.cv/
+theme:
+  name: materialx
+  language: zh
+  logo: assets/avatar-logo.svg
+  favicon: assets/avatar-circle.png
+  palette:
+    scheme: slate
+    primary: black
+    accent: deep orange
+  features:
+    - navigation.top
+    - navigation.instant
+plugins: []
+nav:
+  - 首页: index.md
+  - 使用说明: guide.md
+  - Termux 部署实录: termux-mkdocs-materialx.md
