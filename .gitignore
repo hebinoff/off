@@ -2,10 +2,5 @@
 site/
 __pycache__/
 *.pyc
-.cache/
 *.log
-deploy*.sh
-serve.sh
-install.log
 .last_publish
-watch.log
