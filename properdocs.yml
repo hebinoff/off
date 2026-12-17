@@ -14,7 +14,10 @@ theme:
     - navigation.indexes
     - navigation.top
     - navigation.instant
-plugins: []
+plugins:
+  - blog:
+      blog_dir: blog
+      post_dir: "{blog}/posts"
 nav:
   - 作品:
       - 2023: works/2023.md
@@ -23,5 +26,6 @@ nav:
       - 2026:
           - works/2026/index.md
           - 测试文章: works/2026/test-article.md
-  - 博客: blog/index.md
+  - 博客:
+      - blog/index.md
   - 联系: contact.md
