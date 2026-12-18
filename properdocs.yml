@@ -6,7 +6,7 @@ theme:
   logo: assets/avatar-logo.svg
   favicon: assets/avatar-circle.png
   palette:
-    scheme: slate
+    scheme: default
     primary: white
     accent: indigo
   features:
