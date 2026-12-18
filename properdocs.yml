@@ -7,8 +7,8 @@ theme:
   favicon: assets/avatar-circle.png
   palette:
     scheme: slate
-    primary: black
-    accent: deep orange
+    primary: white
+    accent: indigo
   features:
     - navigation.tabs
     - navigation.indexes
