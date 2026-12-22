@@ -33,6 +33,14 @@ hide:
 
     [:octicons-arrow-right-24: 联系我](contact.md)
 
+-   :material-github:{ .lg .middle } __GitHub__
+
+    ---
+
+    源码、实验与开源项目
+
+    [:octicons-arrow-right-24: 打开 GitHub](https://github.com/hebinoff)
+
 </div>
 
 ## 按年份浏览
